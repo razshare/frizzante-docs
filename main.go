@@ -7,13 +7,13 @@ import (
 	"net/http"
 	"os"
 
-	"main/lib/core/routes"
-	"main/lib/core/routes/statics"
-	"main/lib/core/scopes"
-	"main/lib/core/send"
-	"main/lib/core/servers"
-	"main/lib/core/ssr"
-	"main/lib/core/views"
+	"main/lib/web/routes"
+	"main/lib/web/routes/statics"
+	"main/lib/web/scopes"
+	"main/lib/web/send"
+	"main/lib/web/servers"
+	"main/lib/web/ssr"
+	"main/lib/web/views"
 )
 
 //go:generate frizzante clean

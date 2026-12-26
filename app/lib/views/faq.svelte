@@ -6,8 +6,8 @@
     import Page from "$lib/components/page.svelte"
     import RightSidebar from "$lib/components/right_sidebar.svelte"
     import Title from "$lib/components/title.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
     let { prefix } = $props()
 </script>
 
@@ -44,7 +44,7 @@
         source={`
             package middlewares
 
-            import "main/lib/core/clients"
+            import "main/lib/web/clients"
 
             type Hook func(client *clients.Client, next func()) // Defines a hook function type which will be used by the middleware.
 
@@ -59,9 +59,9 @@
             package middlewares
 
             import (
-                "main/lib/core/clients"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/clients"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
             )
 
             func Apply(middleware *Middleware, routes []routes.Route) {
@@ -100,11 +100,11 @@
 
             import (
                 "embed"
-                "main/lib/core/clients"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/servers"
-                "main/lib/core/view/ssr"
+                "main/lib/web/clients"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/servers"
+                "main/lib/web/view/ssr"
                 "main/lib/middlewares"
                 "main/lib/routes/fallback"
                 "main/lib/routes/todos"
@@ -149,9 +149,9 @@
     <br />
     <br />
     <span>All you need to do is configure your</span>
-    <InlineCode source="app/lib/scripts/core/client.ts" />
+    <InlineCode source="app/lib/scripts/web/client.ts" />
     <span>and</span>
-    <InlineCode source="app/lib/scripts/core/server.ts" />
+    <InlineCode source="app/lib/scripts/web/server.ts" />
     <span>to render your framework.</span>
     <br />
     <br />

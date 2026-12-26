@@ -23,7 +23,7 @@
         lang="svelte"
         source={`
             ${"<"}script lang="ts">
-                import { href } from "$lib/scripts/core/href.ts"
+                import { href } from "$lib/scripts/web/href.ts"
             </script>
             <!--
             Defines a link, which when triggered will either
@@ -56,9 +56,9 @@
 
             import (
                 "embed"
-                "main/lib/core/send"
-                "main/lib/core/ssr"
-                "main/lib/core/views"
+                "main/lib/web/send"
+                "main/lib/web/ssr"
+                "main/lib/web/views"
                 "net/http"
             )
 
@@ -95,7 +95,7 @@
         lang="svelte"
         source={`
             ${"<"}script lang="ts">
-                import { action } from "$lib/scripts/core/action.ts"
+                import { action } from "$lib/scripts/web/action.ts"
             </script>
             <form {...action("/process")}>
                 <input type="text" name="name" />
@@ -132,9 +132,9 @@
 
             import (
                 "embed"
-                "main/lib/core/send"
-                "main/lib/core/ssr"
-                "main/lib/core/views"
+                "main/lib/web/send"
+                "main/lib/web/ssr"
+                "main/lib/web/views"
                 "net/http"
             )
 

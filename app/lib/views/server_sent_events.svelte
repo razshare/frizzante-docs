@@ -18,9 +18,9 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
                 "net/http"
                 "time"
             )
@@ -47,7 +47,7 @@
         lang="svelte"
         source={`
             ${"<"}script lang="ts">
-                import {source} from "$lib/scripts/core/source";
+                import {source} from "$lib/scripts/web/source";
                 const connection = source("/sse")               // Connects to the handler.
                 const channel1 = connection.select("channel-1") // Listens to "channel-1".
                 const channel2 = connection.select("channel-2") // Listens to "channel-2".

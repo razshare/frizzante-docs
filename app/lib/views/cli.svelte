@@ -8,8 +8,8 @@
     import RightSidebar from "$lib/components/right_sidebar.svelte"
     import Tip from "$lib/components/tip.svelte"
     import Title from "$lib/components/title.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
     import { mdiApplication, mdiCodeBraces, mdiFolder } from "@mdi/js"
     let { prefix } = $props()
 </script>
@@ -44,21 +44,79 @@
     <Code
         lang="sh"
         source={`
-            frizzante generate
-            # or frizzante g
+            frizzante generate/*
         `}
     />
     <span>This command generates code and/or resources.</span>
     <Note>
         <span>Many of frizzante’s functionalities come as code and resource generations, not as packages.</span>
     </Note>
+    <ul>
+        <li>
+            <InlineCode source="frizzante generate/migration" />
+            <span>generates a new database migration</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/types" />
+            <span>generates server types (TypeScript)</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/schema" />
+            <span>generates database schema (Go)</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/snapshot" />
+            <span>generates snapshot</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/makefile" />
+            <span>generates makefile</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/config/air" />
+            <span>generates air configuration file</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/binary/air" />
+            <span>generates air binary</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/binary/sqlc" />
+            <span>generates sqlc binary</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/binary/bun" />
+            <span>generates bun binary</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/web" />
+            <span>generates web package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/databases" />
+            <span>generates databases package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/files" />
+            <span>generates files package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/embeds" />
+            <span>generates embeds package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/icons" />
+            <span>generates icons package</span>
+        </li>
+    </ul>
     <br />
     <br />
     <Title text="Configure" />
     <Code lang="sh" source="frizzante configure" />
     <span>Runs</span>
     <ol>
-        <li><InlineCode source="frizzante generate air,bun" /></li>
+        <li><InlineCode source="frizzante generate/binary/air" /></li>
+        <li><InlineCode source="frizzante generate/binary/bun" /></li>
         <li><InlineCode source="frizzante install" /></li>
         <li><InlineCode source="frizzante package" /></li>
         <li><InlineCode source="frizzante migrate" /></li>
@@ -103,16 +161,16 @@
     <Note>
         <span>
             JavaScript packages are installed using <InlineCode source=".gen/bun/bun" /> by default. You can point to a custom
-            Bun binary of your choice by setting <InlineCode source="--bun" />.
+            Bun binary of your choice by setting <InlineCode source="-bun" />.
         </span>
 
         <span>
             For example, the following will install JavaScript packages using a
             <InlineCode source="~/.bun/bun binary" />
         </span>
-        <Code lang="sh" source="frizzante --bun=~/.bun/bun install" />
+        <Code lang="sh" source="frizzante -bun=~/.bun/bun install" />
         <span>Alternatively you can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --bun=bun install" />
+        <Code lang="sh" source="frizzante -bun=bun install" />
         <span>This will force the cli to use the binary present in your path.</span>
     </Note>
     <br />
@@ -140,15 +198,15 @@
     <Note>
         <span>
             JavaScript packages are updated using <InlineCode source=".gen/bun/bun" /> by default. You can point to a custom
-            Bun binary of your choice by setting <InlineCode source="--bun" />
+            Bun binary of your choice by setting <InlineCode source="-bun" />
         </span>
         <span>
             For example, the following will update JavaScript packages using a
             <InlineCode source="~/.bun/bun binary" />
         </span>
-        <Code lang="sh" source="frizzante --bun=~/.bun/bun update" />
+        <Code lang="sh" source="frizzante -bun=~/.bun/bun update" />
         <span>Alternatively you can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --bun=bun update" />
+        <Code lang="sh" source="frizzante -bun=bun update" />
         <span>This will force the cli to use the binary present in your path.</span>
     </Note>
     <br />
@@ -165,7 +223,7 @@
         Runs
         <InlineCode source="vite build" />
         and
-        <InlineCode source="vite build --ssr" />
+        <InlineCode source="vite build -ssr" />
         in order to package the the
         <InlineCode source="app" />
         directory into
@@ -195,25 +253,17 @@
     <Note>
         <span>
             Your app directory is packaged using <InlineCode source=".gen/bun/bun" /> by default. You can point to a custom
-            Bun binary of your choice by setting <InlineCode source="--bun" />.
+            Bun binary of your choice by setting <InlineCode source="-bun" />.
         </span>
         <br />
         <br />
         <span>
             For example, the following will package your app using a <InlineCode source="~/.bun/bun binary" />
         </span>
-        <Code lang="sh" source="frizzante --bun=~/.bun/bun package" />
+        <Code lang="sh" source="frizzante -bun=~/.bun/bun package" />
         <span>Alternatively you can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --bun=bun package" />
+        <Code lang="sh" source="frizzante -bun=bun package" />
         <span>This will force the cli to use the binary present in your path.</span>
-    </Note>
-    <br />
-    <br />
-    <Title text="Package Watch" />
-    <Code lang="sh" source="frizzante package-watch" />
-    <span>Runs <InlineCode source="frizzante package" /> in watch mode.</span>
-    <Note>
-        This will detect changes made only in the <InlineCode source="app" /> directory.
     </Note>
     <br />
     <br />
@@ -232,16 +282,16 @@
     <Note>
         <span>
             The cli uses <InlineCode source=".gen/air/air" /> by default. You can point to a custom Air binary of your choice
-            by setting <InlineCode source="--air" />.
+            by setting <InlineCode source="-air" />.
         </span>
         <br />
         <br />
         <span>For example, the following will run air using a <InlineCode source="~/.air/air" /> binary.</span>
-        <Code lang="sh" source="frizzante --air=~/.air/air dev" />
+        <Code lang="sh" source="frizzante -air=~/.air/air dev" />
         <span>You can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --air=air dev" />
+        <Code lang="sh" source="frizzante -air=air dev" />
         <span>Or even use custom paths for both Air and Bun.</span>
-        <Code lang="sh" source="frizzante --air=air --bun=bun dev" />
+        <Code lang="sh" source="frizzante -air=air -bun=bun dev" />
     </Note>
     <br />
     <br />
@@ -280,7 +330,7 @@
         {/snippet}
     </FileTree>
     <Note>
-        <span>You can specify the output directory of the build process with <InlineCode source="--output" /></span>
+        <span>You can specify the output directory of the build process with <InlineCode source="-output" /></span>
     </Note>
     <Tip>
         <span>You can pass</span>
@@ -295,11 +345,11 @@
             source={`
             #!/usr/bin/env bash
             frizzante package
-            GOOS=windows GOARCH=amd64 frizzante build --output=".gen/bin/windows-amd64" no-package &\\
-            GOOS=linux GOARCH=amd64 frizzante build --output=".gen/bin/linux-amd64" no-package &\\
-            GOOS=linux GOARCH=arm64 frizzante build --output=".gen/bin/linux-arm64" no-package &\\
-            GOOS=darwin GOARCH=amd64 frizzante build --output=".gen/bin/darwin-amd64" no-package &\\
-            GOOS=darwin GOARCH=arm64 frizzante build --output=".gen/bin/darwin-arm64" no-package &\\
+            GOOS=windows GOARCH=amd64 frizzante build -output=".gen/bin/windows-amd64" no-package &\\
+            GOOS=linux GOARCH=amd64 frizzante build -output=".gen/bin/linux-amd64" no-package &\\
+            GOOS=linux GOARCH=arm64 frizzante build -output=".gen/bin/linux-arm64" no-package &\\
+            GOOS=darwin GOARCH=amd64 frizzante build -output=".gen/bin/darwin-amd64" no-package &\\
+            GOOS=darwin GOARCH=arm64 frizzante build -output=".gen/bin/darwin-arm64" no-package &\\
             wait
         `}
         />
@@ -318,15 +368,15 @@
     <Note>
         <span>
             Checks are run using <InlineCode source=".gen/bun/bun" /> by default. You can point to a custom Bun binary of
-            your choice by setting <InlineCode source="--bun" />.
+            your choice by setting <InlineCode source="-bun" />.
         </span>
         <span>
             For example, the following will check your app using a
             <InlineCode source="~/.bun/bun" /> binary.
         </span>
-        <Code lang="sh" source="frizzante --bun=~/.bun/bun check" />
+        <Code lang="sh" source="frizzante -bun=~/.bun/bun check" />
         <span>Alternatively you can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --bun=bun check" />
+        <Code lang="sh" source="frizzante -bun=bun check" />
         <span>This will force the cli to use the binary present in your path.</span>
     </Note>
     <br />
@@ -340,20 +390,20 @@
         `}
     />
     <span>
-        This will run <InlineCode source="go fmt ./..." /> and <InlineCode source="prettier --write ." />
+        This will run <InlineCode source="go fmt ./..." /> and <InlineCode source="prettier -write ." />
         in your <InlineCode source="app" /> directory.
     </span>
     <Note>
         <span>
             Prettier is run using <InlineCode source=".gen/bun/bun" /> by default. You can point to a custom Bun binary of
-            your choice by setting <InlineCode source="--bun" />.
+            your choice by setting <InlineCode source="-bun" />.
         </span>
         <span>
             For example, the following will format your app using a <InlineCode source="~/.bun/bun" /> binary.
         </span>
-        <Code lang="sh" source="frizzante --bun=~/.bun/bun format" />
+        <Code lang="sh" source="frizzante -bun=~/.bun/bun format" />
         <span>Alternatively you can also use a global binary.</span>
-        <Code lang="sh" source="frizzante --bun=bun format" />
+        <Code lang="sh" source="frizzante -bun=bun format" />
         <span>This will force the cli to use the binary present in your path.</span>
     </Note>
     <br />
@@ -383,28 +433,6 @@
             </span>
         </Tip>
     </Note>
-    <br />
-    <br />
-    <Title text="Strict" />
-    <Code
-        lang="sh"
-        source={`
-            frizzante --strict
-            # or frizzante -s
-        `}
-    />
-    <span>
-        Normally <InlineCode source="frizzante" /> will prompt the user for required parameters whenever they're being passed
-        in.
-    </span>
-    <br />
-    <span>
-        The <InlineCode source="--strict" />
-        flag disables this behavior and instead defaults to stopping the program whenever a required parameter is missing.
-    </span>
-    <Tip>
-        <span>This is useful for ci/cd pipelines, automated scripts, batch operations and so on.</span>
-    </Tip>
     <br />
     <br />
     <Title text="Version" />

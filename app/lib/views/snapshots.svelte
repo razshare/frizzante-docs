@@ -65,11 +65,11 @@
                     "log"
                     "os"
 
-                    "main/lib/core/routes"
-                    "main/lib/core/scopes"
-                    "main/lib/core/routes/statics"
-                    "main/lib/core/servers"
-                    "main/lib/core/ssr"
+                    "main/lib/web/routes"
+                    "main/lib/web/scopes"
+                    "main/lib/web/routes/statics"
+                    "main/lib/web/servers"
+                    "main/lib/web/ssr"
                 )
 
                 //go:generate frizzante clean
@@ -132,7 +132,7 @@
         <span>
             Run the frizzante cli and point it to the <InlineCode source="GET /@statics" /> route.
         </span>
-        <Code lang="bash" source="frizzante generate snapshot http://127.0.0.1:8080/@statics" />
+        <Code lang="bash" source="frizzante generate/snapshot http://127.0.0.1:8080/@statics" />
         <span>
             This will retrieve the list of static routes from
             <InlineCode source="http://127.0.0.1:8080/@statics" /> and generate the output in
@@ -145,7 +145,7 @@
                     lang="makefile"
                     source={`
                         snapshot:
-                            frizzante generate snapshot http://127.0.0.1:8080/@statics
+                            frizzante generate/snapshot http://127.0.0.1:8080/@statics
                     `}
                 />
                 so you could also run

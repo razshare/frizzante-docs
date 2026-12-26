@@ -34,20 +34,20 @@ migrate/up:
 migrate/down:
 	frizzante migrate down
 
-new/migration:
-	frizzante generate migration
-
-list/migrations:
+migrations/list:
 	frizzante migrate list
 
+migrations/new:
+	frizzante generate/migration
+
 types:
-	frizzante generate types
+	frizzante generate/types
 
 snapshot:
-	frizzante generate snapshot http://127.0.0.1:8080/@statics
+	frizzante generate/snapshot http://127.0.0.1:8080/@statics
 
 schema:
-	frizzante generate schema
+	frizzante generate/schema
 
 publish:
 	./publish.sh
@@ -64,8 +64,8 @@ publish:
 .PHONY: migrate
 .PHONY: migrate/up
 .PHONY: migrate/down
-.PHONY: new/migration
-.PHONY: list/migrations
+.PHONY: migrations/list
+.PHONY: migrations/new
 .PHONY: types
 .PHONY: snapshot
 .PHONY: schema

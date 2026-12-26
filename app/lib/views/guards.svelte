@@ -23,9 +23,9 @@
             package main
 
             import (
-                "main/lib/core/guards"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/guards"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "main/lib/routes/data"
                 "net/http"
             )
@@ -72,12 +72,12 @@
             package main
 
             import (
-                "main/lib/core/databases"
-                "main/lib/core/databases/schema"
-                "main/lib/core/guards"
-                "main/lib/core/negotiate"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/databases"
+                "main/lib/web/databases/schema"
+                "main/lib/web/guards"
+                "main/lib/web/negotiate"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "main/lib/routes/dashboard"
                 "main/lib/routes/public"
                 "main/lib/routes/settings"

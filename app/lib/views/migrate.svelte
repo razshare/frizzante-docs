@@ -38,7 +38,7 @@
     </FileTree>
     <br />
     <span>You can either create these files manually, or use</span>
-    <InlineCode source="frizzante generate migration" />
+    <InlineCode source="frizzante generate/migration" />
     <span>which will create a migration file using the local date, time and timezone.</span>
     <br />
     <br />
@@ -86,9 +86,12 @@
 
     <Tip>
         <span>The following migrate program comes with the base starter template.</span>
-        <br/>
-        <br/>
-        <span>This implementation manages and tracks migrations within the database itself, however it is intended for you to modify it according to your needs and/or preferences.</span>
+        <br />
+        <br />
+        <span
+            >This implementation manages and tracks migrations within the database itself, however it is intended for
+            you to modify it according to your needs and/or preferences.</span
+        >
     </Tip>
 
     <FileTree>
@@ -229,8 +232,8 @@
         `}
     />
     <span>this will migrate your database up.</span>
-    <br>
-    <br>
+    <br />
+    <br />
     <span>You can also migrate it down.</span>
     <Code
         lang="sh"

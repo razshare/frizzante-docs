@@ -69,9 +69,9 @@
     import Icon from "$lib/components/icons/icon.svelte"
     import Logo from "$lib/components/logo.svelte"
     import Searchbar from "$lib/components/searchbar.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
-    import { IS_BROWSER } from "$lib/scripts/core/is_browser"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
+    import { IS_BROWSER } from "$lib/scripts/web/is_browser"
     import { mdiFunction, mdiGithub } from "@mdi/js"
     type Props = {
         search: string

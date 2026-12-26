@@ -10,8 +10,8 @@
     import RightSidebar from "$lib/components/right_sidebar.svelte"
     import Tip from "$lib/components/tip.svelte"
     import Title from "$lib/components/title.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
     import { mdiCodeBraces } from "@mdi/js"
     let { prefix } = $props()
 </script>
@@ -49,7 +49,7 @@
         `}
     />
     <Note>
-        The  <InlineCode source="$lib/" /> path is an alias for <InlineCode source="app/lib/" />
+        The <InlineCode source="$lib/" /> path is an alias for <InlineCode source="app/lib/" />
     </Note>
     <br />
     <br />
@@ -68,7 +68,7 @@
         `}
     />
     <Note>
-        The  <InlineCode source="$lib/" /> path is an alias for <InlineCode source="app/lib/" />
+        The <InlineCode source="$lib/" /> path is an alias for <InlineCode source="app/lib/" />
     </Note>
     <Note>
         <span>
@@ -113,11 +113,11 @@
 
             import (
                 "embed"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
-                "main/lib/core/ssr"
-                "main/lib/core/views"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
+                "main/lib/web/ssr"
+                "main/lib/web/views"
                 "net/http"
             )
 
@@ -154,11 +154,11 @@
 
             import (
                 "embed"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
-                "main/lib/core/ssr"
-                "main/lib/core/views"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
+                "main/lib/web/ssr"
+                "main/lib/web/views"
                 "net/http"
             )
 
@@ -192,11 +192,11 @@
 
             import (
                 "embed"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
-                "main/lib/core/ssr"
-                "main/lib/core/views"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
+                "main/lib/web/ssr"
+                "main/lib/web/views"
                 "net/http"
             )
 
@@ -260,11 +260,11 @@
 
                 import (
                     "embed"
-                    "main/lib/core/routes"
-                    "main/lib/core/scopes"
-                    "main/lib/core/send"
-                    "main/lib/core/ssr"
-                    "main/lib/core/views"
+                    "main/lib/web/routes"
+                    "main/lib/web/scopes"
+                    "main/lib/web/send"
+                    "main/lib/web/ssr"
+                    "main/lib/web/views"
                     "net/http"
                 )
 
@@ -303,11 +303,11 @@
 
                 import (
                     "embed"
-                    "main/lib/core/routes"
-                    "main/lib/core/scopes"
-                    "main/lib/core/send"
-                    "main/lib/core/ssr"
-                    "main/lib/core/views"
+                    "main/lib/web/routes"
+                    "main/lib/web/scopes"
+                    "main/lib/web/send"
+                    "main/lib/web/ssr"
+                    "main/lib/web/views"
                     "net/http"
                 )
 
@@ -338,11 +338,11 @@
 
                     import (
                         "embed"
-                        "main/lib/core/csr"
-                        "main/lib/core/routes"
-                        "main/lib/core/scopes"
-                        "main/lib/core/send"
-                        "main/lib/core/views"
+                        "main/lib/web/csr"
+                        "main/lib/web/routes"
+                        "main/lib/web/scopes"
+                        "main/lib/web/send"
+                        "main/lib/web/views"
                         "net/http"
                     )
 
@@ -376,11 +376,11 @@
 
                 import (
                     "embed"
-                    "main/lib/core/routes"
-                    "main/lib/core/scopes"
-                    "main/lib/core/send"
-                    "main/lib/core/ssr"
-                    "main/lib/core/views"
+                    "main/lib/web/routes"
+                    "main/lib/web/scopes"
+                    "main/lib/web/send"
+                    "main/lib/web/ssr"
+                    "main/lib/web/views"
                     "net/http"
                 )
 

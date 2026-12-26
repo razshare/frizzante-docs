@@ -31,9 +31,9 @@
 
 <script lang="ts">
     import MenuItem from "$lib/components/menu_item.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
-    import { root } from "$lib/scripts/core/root.svelte"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
+    import { root } from "$lib/scripts/web/root.svelte"
     type Item = { text: string; viewName: string; href: string }
     const pending: Record<string, boolean> = $state({})
     let { prefix } = $props()

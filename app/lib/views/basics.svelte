@@ -8,8 +8,8 @@
     import RightSidebar from "$lib/components/right_sidebar.svelte"
     import Tip from "$lib/components/tip.svelte"
     import Title from "$lib/components/title.svelte"
-    import { href } from "$lib/scripts/core/href.svelte"
     import { base } from "$lib/scripts/strings/base"
+    import { href } from "$lib/scripts/web/href.svelte"
     let { prefix } = $props()
 </script>
 
@@ -35,9 +35,9 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/servers"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/servers"
                 "net/http"
             )
 
@@ -65,8 +65,8 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -89,8 +89,8 @@
 
             import (
                 "io"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -109,8 +109,8 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -132,8 +132,8 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -155,8 +155,8 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -181,8 +181,8 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -207,9 +207,9 @@
             package main
 
             import (
-                "main/lib/core/receive"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/receive"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -232,9 +232,9 @@
                 package main
 
                 import (
-                    "main/lib/core/receive"
-                    "main/lib/core/routes"
-                    "main/lib/core/scopes"
+                    "main/lib/web/receive"
+                    "main/lib/web/routes"
+                    "main/lib/web/scopes"
                     "mime/multipart"
                     "net/http"
                 )
@@ -285,10 +285,10 @@
             package main
 
             import (
-                "main/lib/core/receive"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
+                "main/lib/web/receive"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
                 "net/http"
             )
 
@@ -319,10 +319,10 @@
             package main
 
             import (
-                "main/lib/core/receive"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
+                "main/lib/web/receive"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
                 "net/http"
             )
 
@@ -347,9 +347,9 @@
             package main
 
             import (
-                "main/lib/core/negotiate"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/negotiate"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
             )
 
@@ -386,9 +386,9 @@
             package main
 
             import (
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
-                "main/lib/core/send"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
+                "main/lib/web/send"
                 "net/http"
             )
 

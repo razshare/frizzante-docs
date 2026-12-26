@@ -53,9 +53,9 @@
 </style>
 
 <script lang="ts">
-    import { href } from "$lib/scripts/core/href.svelte"
     import { scrollTo } from "$lib/scripts/scroll_to"
     import type { Suggestion } from "$lib/scripts/searchbar/suggestion"
+    import { href } from "$lib/scripts/web/href.svelte"
     type Props = Suggestion & { prefix: string; body: false | HTMLDivElement }
     let { description, page, section, href: createSuggestionHref, prefix, body }: Props = $props()
     let suggestionHref = $derived(createSuggestionHref(prefix))

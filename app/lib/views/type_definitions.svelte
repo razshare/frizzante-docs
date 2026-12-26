@@ -55,7 +55,7 @@
                 package main
 
                 import (
-                    "main/lib/core/types"
+                    "main/lib/web/types"
                     "main/lib/routes/todos"
                 )
 
@@ -71,7 +71,7 @@
         <Code
             lang="shell"
             source={`
-                frizzante generate types
+                frizzante generate/types
                 # or go run ./types
             `}
         />

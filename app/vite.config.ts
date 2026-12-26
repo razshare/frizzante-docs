@@ -34,11 +34,12 @@ export default defineConfig({
     build: {
         sourcemap,
         copyPublicDir: true,
-        rollupOptions: {
+        rolldownOptions: {
             input: {
                 index: "./index.html",
             },
             output: {
+                codeSplitting: true,
                 chunkFileNames: `assets/[name].js`,
                 assetFileNames: `assets/[name].[ext]`,
             },

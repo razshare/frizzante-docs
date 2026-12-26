@@ -19,9 +19,9 @@
 
             import (
                 "io"
-                "main/lib/core/negotiate"
-                "main/lib/core/routes"
-                "main/lib/core/scopes"
+                "main/lib/web/negotiate"
+                "main/lib/web/routes"
+                "main/lib/web/scopes"
                 "net/http"
                 "time"
             )
