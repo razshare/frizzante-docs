@@ -72,6 +72,9 @@ __debug*
 /.gen
 /main
 /cover.*
+/*.sqlite
+/.start
+/.start.exe
 
 # App
 /docs
