@@ -1,1 +1,1 @@
-import{t as e}from"./shellscript.js";export{e as default};
+export{t as default}from"./shellscript.js";
