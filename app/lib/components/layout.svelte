@@ -1,7 +1,7 @@
 <style>
     :root {
         --layout-padding: 1rem;
-        --layout-navbar-background: #100f0f;
+        --layout-navbar-background: transparent;
     }
     .layout {
         display: grid;

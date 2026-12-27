@@ -22,8 +22,8 @@
     <br />
     <br />
     <Title type="h3" text="Get Started" />
-    <KeyedSection key="1" description="Build your program statically.">
-        <Code lang="sh" source="CGO_ENABLED=0 frizzante build" />
+    <KeyedSection key="1" description="Build your program.">
+        <Code lang="sh" source="frizzante build" />
     </KeyedSection>
     <KeyedSection key="2" description="Migrate database.">
         <Code lang="sh" source="cd .gen/bin && ./migrate" />

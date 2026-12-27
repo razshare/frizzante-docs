@@ -37,6 +37,11 @@
     </KeyedSection>
     <KeyedSection key="4" description="Migrate development.">
         <Code lang="bash" source="frizzante migrate" />
+        <Note>
+            <span>The starting template uses Sqlite3 as a database, which requires GCC to be installed on your machine.</span>
+            <br/>
+            <span>If you don't have it installed, get started <a target="_blank" href="https://www.msys2.org/">here</a>.</span>
+        </Note>
     </KeyedSection>
     <KeyedSection key="5" description="Start development.">
         <Code lang="bash" source="frizzante dev" />
