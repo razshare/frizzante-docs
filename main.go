@@ -7,12 +7,12 @@ import (
 	"net/http"
 	"os"
 
+	"main/lib/ssr"
 	"main/lib/web/routes"
 	"main/lib/web/routes/statics"
 	"main/lib/web/scopes"
 	"main/lib/web/send"
 	"main/lib/web/servers"
-	"main/lib/web/ssr"
 	"main/lib/web/views"
 )
 

@@ -14,7 +14,7 @@ import (
 	"sync"
 
 	"main/lib/embeds"
-	"main/lib/web/javascript"
+	"main/lib/ssr/javascript"
 	"main/lib/web/views"
 	"main/lib/web/views/renders"
 )

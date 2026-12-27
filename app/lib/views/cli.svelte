@@ -108,6 +108,18 @@
             <InlineCode source="frizzante generate/package/icons" />
             <span>generates icons package</span>
         </li>
+        <li>
+            <InlineCode source="frizzante generate/package/csr" />
+            <span>generates csr package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/ssr" />
+            <span>generates ssr package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/app" />
+            <span>generates app directory</span>
+        </li>
     </ul>
     <br />
     <br />

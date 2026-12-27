@@ -14,8 +14,8 @@ import (
 
 	"github.com/evanw/esbuild/pkg/api"
 	"main/lib/files"
-	"main/lib/web/esbuild"
-	"main/lib/web/javascript"
+	"main/lib/ssr/esbuild"
+	"main/lib/ssr/javascript"
 	"main/lib/web/views"
 	"main/lib/web/views/renders"
 )
