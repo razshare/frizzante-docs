@@ -59,16 +59,17 @@ __debug*
 /tmp
 
 # Frizzante
-/start
-/start.*
-/migrate
-/migrate.*
-/frizzante
-/frizzante-*
-/main
 /.gen
+/main
+/cover.*
+/*.sqlite
+/.start
+/.start.exe
+/.migrate
+/.migrate.exe
+/.types
+/.types.exe
 /.tmp
 /app
 /lib
-/cover.*
 /asd
