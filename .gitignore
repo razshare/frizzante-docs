@@ -59,6 +59,10 @@ __debug*
 /tmp
 
 # Frizzante
+/start
+/start.*
+/migrate
+/migrate.*
 /frizzante
 /frizzante-*
 /main
