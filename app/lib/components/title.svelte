@@ -87,32 +87,32 @@
 <a class="title" href="#{id}" {onmouseover} {onmouseout} {onfocus} {onblur}>
     <div class="title-text" style="font-size:{typeToSize(tag)}">
         {#if tag === "h1"}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {:else if tag === "h2"}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {:else if tag === "h3"}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {:else if tag === "h4"}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {:else if tag === "h5"}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {:else}
-            <span {id} class:no-margin={noMargin}>
+            <span {id} class={{"no-margin":noMargin}}>
                 <span>{text}</span>
             </span>
         {/if}
     </div>
-    <div class="title-icon" class:visible={hovered}>
+    <div class={["title-icon",{"visible":hovered}]}>
         <Icon path={mdiLinkVariant} size={typeToSize(tag)} />
     </div>
 </a>

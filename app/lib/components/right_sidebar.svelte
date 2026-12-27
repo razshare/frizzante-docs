@@ -36,7 +36,7 @@
 </script>
 
 {#snippet item(item: Item)}
-    {@const id = textToAnchor(item.text)}
+    {const id = $derived(textToAnchor(item.text))}
     <a
         href="#{id}"
         class="right-sidebar-item"

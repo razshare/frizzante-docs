@@ -87,7 +87,7 @@
         <Title type="h6" text={description} noMargin />
         {@render children()}
     </div>
-    <div class="keyed-section-link" class:hidden={noLink}>
+    <div class={["keyed-section-link",{"hidden": noLink}]}>
         <div class="keyed-section-badge-bar"></div>
     </div>
 </div>

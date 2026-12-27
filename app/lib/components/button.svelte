@@ -50,7 +50,7 @@
     let { start, children, end, ghost = false, href: path = "" }: Props = $props()
 </script>
 
-<a class="button" class:ghost {...href(path)}>
+<a class={["button",{ghost}]} {...href(path)}>
     <span class="button-start">
         {#if start}
             {@render start()}

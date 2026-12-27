@@ -85,7 +85,7 @@
             {@render children()}
         {/if}
     </div>
-    <div class="file-tree-directory-link" class:hidden={!children}>
+    <div class={["file-tree-directory-link", {"hidden":!children}]}>
         <div class="file-tree-directory-link-bar"></div>
     </div>
 </div>

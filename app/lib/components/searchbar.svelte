@@ -156,14 +156,13 @@
 </script>
 
 <div class="searchbar">
-    <button class="button" class:focused>
-        <div class="icon" class:focused>
+    <button class={["button",{focused}]}>
+        <div class={["icon",{focused}]}>
             <Icon path={mdiLayersSearch} size="1.5rem" />
         </div>
         <input
             bind:this={input}
-            class="text"
-            class:focused
+            class={["text",{focused}]}
             type="text"
             {onfocus}
             {onblur}

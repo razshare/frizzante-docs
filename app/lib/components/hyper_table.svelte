@@ -40,7 +40,7 @@
         </thead>
         <tbody>
             {#each Object.keys(hyperlinks) as key (key)}
-                {@const value = hyperlinks[key]}
+                {const value = $derived(hyperlinks[key])}
                 <tr>
                     <td>
                         <span>{key}</span>

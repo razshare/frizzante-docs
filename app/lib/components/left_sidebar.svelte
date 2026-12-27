@@ -41,8 +41,7 @@
 
 {#snippet item(item: Item)}
     <a
-        class="left-sidebar-item"
-        class:active={root.view.name === item.viewName}
+        class={["left-sidebar-item", {"active": root.view.name === item.viewName}]}
         {...href(item.href, {
             onpending() {
                 pending[item.viewName] = true
