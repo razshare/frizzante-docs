@@ -69,8 +69,12 @@
             <span>generates snapshot</span>
         </li>
         <li>
-            <InlineCode source="frizzante generate/makefile" />
-            <span>generates makefile</span>
+            <InlineCode source="frizzante generate/web/makefile" />
+            <span>generates web makefile</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/term/makefile" />
+            <span>generates term makefile</span>
         </li>
         <li>
             <InlineCode source="frizzante generate/config/air" />
@@ -89,8 +93,16 @@
             <span>generates bun binary</span>
         </li>
         <li>
-            <InlineCode source="frizzante generate/package/web" />
-            <span>generates web package</span>
+            <InlineCode source="frizzante generate/package/go/web" />
+            <span>generates go web package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/app/web" />
+            <span>generates app web package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/package/term" />
+            <span>generates term package</span>
         </li>
         <li>
             <InlineCode source="frizzante generate/package/databases" />
@@ -115,6 +127,10 @@
         <li>
             <InlineCode source="frizzante generate/package/ssr" />
             <span>generates ssr package</span>
+        </li>
+        <li>
+            <InlineCode source="frizzante generate/zepto.css" />
+            <span>generates zepto.css</span>
         </li>
         <li>
             <InlineCode source="frizzante generate/app" />
