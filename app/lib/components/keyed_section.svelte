@@ -1,11 +1,11 @@
 <style>
     :root {
         --keyed-section-circle-size: 1rem;
-        --keyed-section-circle-background: rgba(255, 255, 255, 0.3);
-        --keyed-section-link-background: rgba(255, 255, 255, 0.3);
+        --keyed-section-circle-background: #FF5F00;
+        --keyed-section-link-background: #FF5F00;
         --keyed-section-link-width: 0.3rem;
         --keyed-section-gap: 0.3rem;
-        --keyed-section-badge-key-text: inherit;
+        --keyed-section-badge-key-text: #31200e;
     }
     .keyed-section {
         display: grid;

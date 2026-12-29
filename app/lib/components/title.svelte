@@ -1,7 +1,7 @@
 <style>
     :root {
         --title-text: #cecdc3;
-        --title-link: #d24317;
+        --title-link: #FF5F00;
     }
     .title {
         display: grid;

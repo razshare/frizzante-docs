@@ -2,7 +2,7 @@
     :root {
         --button-padding: 1rem;
         --button-roundness: 0;
-        --button-background: #d24317;
+        --button-background: #FF5F00;
         --button-text: #100f0f;
         --button-ghost-background: transparent;
         --button-ghost-text: #cecdc3;

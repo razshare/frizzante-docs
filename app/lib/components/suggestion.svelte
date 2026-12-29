@@ -4,7 +4,7 @@
         --suggestion-roundness: 0;
         --suggestion-text: #c0c0c0;
         --suggestion-hover-background: rgba(210, 67, 23, 0.05);
-        --suggestion-hover-text: #d24317;
+        --suggestion-hover-text: #FF5F00;
     }
     .suggestion {
         border: 0;

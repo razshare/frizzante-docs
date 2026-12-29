@@ -1,6 +1,6 @@
 <style>
     :root {
-        --logo-text: #d24317;
+        --logo-text: #FF5F00;
     }
     .logo {
         color: var(--logo-text);

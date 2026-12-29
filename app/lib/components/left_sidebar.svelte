@@ -4,7 +4,7 @@
         --left-sidebar-padding: 1rem;
         --left-sidebar-item-roundness: 0;
         --left-sidebar-text: #cecdc3;
-        --left-sidebar-text-active: #d24317;
+        --left-sidebar-text-active: #FF5F00;
     }
     .left-sidebar {
         display: grid;

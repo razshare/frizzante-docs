@@ -3,7 +3,7 @@
 :root {
     --shiki-padding: 1rem;
     --shiki-roundness: 1rem;
-    --a-text: #d24317;
+    --a-text: #FF5F00;
     --body-text: #cecdc3;
     --body-background: #100f0f;
 }
@@ -45,5 +45,5 @@ a:hover {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #d24317;
+    background: #FF5F00;
 }

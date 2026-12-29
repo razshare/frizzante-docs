@@ -1,6 +1,6 @@
 <style>
     :root {
-        --navbar-title-text: #d24317;
+        --navbar-title-text: #FF5F00;
         --navbar-tile-size: 1.5rem;
         --navbar-gap: 1rem;
     }
