@@ -45,7 +45,7 @@
                 Routes: []routes.Route{
                     {
                         Pattern: "GET /", 
-                        Handler: func(_ scopes.Scope, request *http.Request, writer http.ResponseWriter) {
+                        Handler: func(_ scopes.Scope, _ *http.Request, _ http.ResponseWriter) {
                             // ---> Handle request here. <---
                         },
                     },

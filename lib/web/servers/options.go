@@ -8,7 +8,7 @@ import (
 	"main/lib/web/routes"
 )
 
-type StartOptions struct {
+type Options struct {
 	Address        string
 	Certificate    string
 	Key            string

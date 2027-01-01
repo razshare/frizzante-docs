@@ -7,12 +7,12 @@ import (
 
 // Json sends json content.
 //
-// Compatible with web sockets and server sent events.
-func Json(writer http.ResponseWriter, value any) (err error) {
-	var data []byte
-	if data, err = json.Marshal(value); err != nil {
+// Compatible with websockets and server sent events.
+func Json(w http.ResponseWriter, val any) (err error) {
+	var d []byte
+	if d, err = json.Marshal(val); err != nil {
 		return
 	}
-	_, err = writer.Write(data)
+	_, err = w.Write(d)
 	return
 }
